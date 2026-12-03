@@ -120,7 +120,7 @@
       for(const row of rows){
         const values=[row.dataset.item,row.dataset.quantity,row.dataset.unit];
         row.querySelectorAll('[data-price]').forEach((el,i)=>values.push(el.value,row.querySelectorAll('[data-line]')[i].textContent));
-        records.push([...values,row.querySelector('[data-note]').value]);
+        records.push([...values,row.querySelector('.quote-note input').value]);
       }
       records.push(['现场另项净增额','','',...Array.from(box.querySelectorAll('[data-extra]')).flatMap(i=>['',i.value]),'']);
       records.push(['合计','','',...[0,1,2].flatMap(i=>['',byId('quote-total-'+i).textContent]),'']);
