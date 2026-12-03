@@ -1,11 +1,13 @@
-# 同檐两户 · 惠东双家庭住宅
+# 同檐两户 · 惠东返乡茶宅
 
-[微信看房首页](https://kingkazmax.github.io/twin-family-home/) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v2/model/walk.html) · [现行方案图册，11 页](https://kingkazmax.github.io/twin-family-home/v2/design/current/index.html)
+[微信图文首页](https://kingkazmax.github.io/twin-family-home/) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v3/model/walk.html) · [13 张 A3 图与 CAD](https://kingkazmax.github.io/twin-family-home/v3/drawings/index.html)
 
-首层 8 × 8 米供两家共用。二层 8 × 9.5 米，两户各有电厨、起居区、卧室和独卫。站在门口朝村道，左临鱼塘，右邻侧为无窗实墙，两家卧室均向后开窗。公梯贯通首层、二层和可种植的共用屋顶。
+首层 64 ㎡两家共用，增加公用电厨、长凳茶席和临塘圆桌。二层 76 ㎡分两套，各有厨房、独卫及一间后窗卧室。屋顶菜园从共用楼梯直达。站门口面朝村道，左手是鱼塘，右邻侧无窗。
 
-网页首屏并列外观材质意向图和可操作的室内模型。首页可滚动浏览七张 AI 材质图、同源模型渲染、平立剖图、已建项目导读和合同资料。漫游支持触屏、键盘、分层及十个起点。Three.js 和模型随站点提供。
+- [五个已建案例与广东农房图册排版示例](https://kingkazmax.github.io/twin-family-home/v3/drawings/cases.html)
+- [预算、三家询价工作表与本地承包装修联络渠道](https://kingkazmax.github.io/twin-family-home/v3/cost/index.html)
+- [父亲户地上合建的约定、亲属出资和下一代安排](https://kingkazmax.github.io/twin-family-home/v3/family/index.html)
+- [当前家庭离线资料](https://kingkazmax.github.io/twin-family-home/v3/files/family-v3.zip)
+- [附全套广东农房图集的 R3 完整资料](https://github.com/KINGKAZMAX/twin-family-home/releases/download/tea-home-r3/complete-r3.zip)
 
-[下载家庭包](https://kingkazmax.github.io/twin-family-home/v2/files/family-v2.zip) · [含广东省住建厅原版图集的完整资料包](https://github.com/KINGKAZMAX/twin-family-home/releases/download/roof-garden-v2/complete-v2.zip)
-
-下载包含三层 DXF、Blender、GLB 和单文件离线漫游。正式报建、施工图和签约需结合当地审批、测绘、地基和塘岸条件。本案参考资料保留来源。Three.js 的 MIT 许可证见 v2/model/THREE-LICENSE.txt。
+本次发布包括 7 张新增 AI 生活场景、同源模型视图、Blender/GLB、纸空间 DXF、预算 XLSX、家庭协议及工程增补。方案用于家庭讨论、现场委托和询价。图件内注明实测、塘岸勘察、结构机电及审批的待办事项。照片制作说明与模型软件许可证随文件提供。R1、R2 的资料保留以供对照。
