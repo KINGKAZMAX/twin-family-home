@@ -2,6 +2,10 @@
 
 [打开微信图文首页](https://kingkazmax.github.io/twin-family-home/) · [完整资料目录与检索](https://kingkazmax.github.io/twin-family-home/#all-details) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v3/model/walk.html)
 
+手机首页可逐层查看平面，从村道一键进入 Three.js 漫游。左侧摇杆移动，右侧拖动或四向按钮改变视线。材质页以同一视点展示三套饰面，可走入对应的实时模型。
+
+[对照三套材质](https://kingkazmax.github.io/twin-family-home/#finishes) · [查看各层户型](https://kingkazmax.github.io/twin-family-home/#floor-guide)
+
 首层 64 ㎡供两家饮茶、聚餐、共用电厨。二层 76 ㎡分为两套，各有独立厨房、卫生间和一间后窗卧室。共用楼梯直达可种花种菜的屋顶。站在自家门口面朝村道，左手临塘，右手邻房一侧留整面实墙。
 
 | 想看什么 | 网页入口 |
@@ -14,6 +18,6 @@
 | 两家出资、使用与下一代安排 | [家庭协议](https://kingkazmax.github.io/twin-family-home/#family-agreement) |
 | 报建、承包和验收 | [报建手册](https://kingkazmax.github.io/twin-family-home/#permit-guide) · [合同主文](https://kingkazmax.github.io/twin-family-home/#construction-contract) · [合同补充](https://kingkazmax.github.io/twin-family-home/#construction-addendum) |
 
-[家庭离线版（含省图集选页）](https://kingkazmax.github.io/twin-family-home/v3/files/web-details.zip) · [完整离线版（含省图集原版 PDF 和全部 695 页）](https://github.com/KINGKAZMAX/twin-family-home/releases/download/tea-home-details/complete.zip)
+[家庭离线版（含省图集选页）](https://kingkazmax.github.io/twin-family-home/v4/files/mobile-home.zip) · [完整离线版（含省图集原版 PDF 和全部 695 页）](https://github.com/KINGKAZMAX/twin-family-home/releases/download/mobile-tour-v4/complete.zip)
 
 项目图用于家庭讨论、设计委托和询价。施工前须结合实测边界、塘岸地勘、结构机电设计和当地审批确定正式图。模型、纸空间 DXF、报价 XLSX、填写版协议与 PDF 随网页提供。

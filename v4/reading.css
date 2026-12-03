@@ -1,0 +1,78 @@
+/* Shared screen typography for the current drawing, estimate and agreement readers. */
+@media screen {
+  html.doc-reader {
+    --paper: #faf8f4;
+    --ink: #24211f;
+    --muted: #655e58;
+    --rule: #d9d2c8;
+    --line: #d9d2c8;
+    --tea: #a13d26;
+    --accent: #a13d26;
+    --pale: #f2ede5;
+    --sand: #faf8f4;
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-block-start: 1rem;
+  }
+  .doc-reader body { background: var(--paper); color: var(--ink); }
+  .doc-reader a { color: var(--accent); text-underline-offset: .21em; }
+  .doc-reader :is(header, nav, footer, .copy, .choice, .sheet, .meta, .refs, .tools, th, td) { border-color: var(--rule); }
+  .doc-reader :is(h1,h2,h3) { color: var(--ink); text-wrap: pretty; }
+  .doc-reader :is(.small, .meta, .scope, .tag, .folio, .cards span, .cards small, .tools output, th small) { color: var(--muted); }
+  .doc-reader :is(.actions button, .actions a, .file-label, .materials a, .tools button, .page-nav button, .page-nav select) {
+    color: var(--ink); background: #fffdfa; border: 1px solid var(--rule); min-height: 44px;
+  }
+  .doc-reader :is(a, button, input, select, summary, [contenteditable]):focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 3px;
+  }
+  .doc-reader :is(.hint,.note) { background: #f5eae1; border-color: #b05b41; }
+  .doc-reader :is(.field input, .field textarea, .field select, .f) {
+    border-color: #aa9e92; background: #fffcf8; color: var(--ink);
+  }
+  .doc-reader :is(.drawing text,.drawing .s) { fill: var(--ink); }
+  .doc-reader .drawing { background: #f2ede5; }
+  .doc-budget :is(.cards div, article) { border-color: var(--rule); }
+  .doc-budget .cards div:first-child, .doc-budget a.button { background: #6f3122; color: white; }
+  .doc-budget .cards div:first-child * { color: white; }
+  .doc-budget .bar i { background: #b45e40; }
+  .doc-budget h2 { border-top: 1px solid var(--rule); }
+  .doc-budget thead, .doc-form :is(th, .meta) { background: #f3eee7; }
+  .doc-budget header, .doc-reader .intro { max-width: 56rem; }
+  .doc-atlas :is(header,.bar) { background: #faf8f4; border-color: var(--rule); }
+  .doc-atlas :is(.viewer,main) { background: #eae5de; }
+  .doc-atlas .viewer img { background: white; color: var(--ink); }
+  .doc-form nav { background: #f7f3ed; color: var(--ink); border-color: var(--rule); }
+  .doc-form nav :is(button,a) { color: var(--accent); }
+  .doc-form nav button { background: white; border: 1px solid var(--rule); min-height: 42px; }
+}
+@media screen and (max-width: 650px) {
+  .doc-reader:not(.doc-atlas) body { font-size: 16px; line-height: 1.68; }
+  .doc-reader:not(.doc-atlas) main, .doc-reader:not(.doc-atlas,.doc-form) header > div {
+    padding-inline: max(18px, env(safe-area-inset-left)) max(18px, env(safe-area-inset-right));
+  }
+  .doc-reader:not(.doc-atlas) nav a, .doc-reader :is(.links a, header a, summary) {
+    display: inline-flex; align-items: center; min-height: 44px;
+  }
+  .doc-reader .links { gap: .2em 1.1em; }
+  .doc-reader .field :is(input,textarea,select) { font-size: 16px; min-height: 42px; }
+  .doc-form nav { position: static; padding: 8px 14px; }
+  .doc-form main { padding-inline: 0 !important; margin: 0 auto; }
+  .doc-form main section { padding: 22px 18px; box-shadow: none; border-top: 1px solid var(--rule); }
+  .doc-form .tablewrap { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+  .doc-reader input, .doc-reader select, .doc-reader textarea { font-size: 16px; }
+  .doc-budget .cards { grid-template-columns: 1fr; gap: 5px; }
+  .doc-budget .cards > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 8px; padding: 11px 14px; }
+  .doc-budget .cards strong { grid-column: 2; grid-row: 1 / span 2; font-size: 30px; }
+  .doc-budget .cards small { font-size: 15px; font-weight: 650; }
+  .doc-budget .cards span { grid-column: 1; font-size: 13px; }
+  .doc-budget .part table, .doc-budget .part tbody { display: block; min-width: 0; }
+  .doc-budget .part thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .doc-budget .part tbody tr { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid var(--rule); padding: 12px 0; gap: 5px 8px; }
+  .doc-budget .part tbody :is(th,td) { display: block; border: 0; text-align: left; padding: 0; }
+  .doc-budget .part tbody th { grid-column: 1 / -1; font-weight: 600; font-size: 16px; }
+  .doc-budget .part th small { display: block; font: 14px/1.5 system-ui,sans-serif; }
+  .doc-budget .part td:nth-child(2) { grid-column: 1 / -1; color: var(--muted); }
+  .doc-budget .part td[data-tier]::before { content: attr(data-tier); display: block; color: var(--muted); font-size: 12px; }
+  .doc-atlas header { padding-inline: 10px; }
+}

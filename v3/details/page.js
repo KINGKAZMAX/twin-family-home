@@ -42,9 +42,8 @@
       range.setStartBefore(h);
       if (nodes[i+1]) range.setEndBefore(nodes[i+1]);
       else range.setEndAfter(main.lastElementChild);
-      const content = range.cloneContents();
-      for (const item of content.querySelectorAll('script,style,button,input,textarea,select')) item.remove();
-      const text = (content.textContent||'').replace(/\s+/g,' ').trim();
+      // Reading the Range as text avoids creating detached copies of every gallery image.
+      const text = range.toString().replace(/\s+/g,' ').trim();
       const title = h.textContent.trim();
       entries.push({ h, title, text, lower: text.toLowerCase(), section: h.closest('section.sect,section.cfm')?.querySelector('h2')?.textContent || '' });
     });

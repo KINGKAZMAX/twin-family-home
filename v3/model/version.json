@@ -292,5 +292,86 @@
       "bytes": 123633,
       "sha256": "bcaa5f6d09e3a12ed2b900ad76a4e52252390f28bd0d9c3ca8bf3ed836a60b02"
     }
+  },
+  "mobile_viewer": {
+    "edition": "手机看房 V4",
+    "date": "2026-12-04",
+    "online": "walk.html",
+    "offline": "offline.html",
+    "renderer": "Three.js",
+    "encoding": "glTF 2.0 / EXT_meshopt_compression",
+    "start": "村道入口",
+    "compare_at": "首层茶席",
+    "finishes": {
+      "oak": "暖白 · 浅橡木",
+      "mineral": "浅灰 · 水磨石",
+      "clay": "陶红 · 烧结砖"
+    },
+    "files": {
+      "finishes/clay.webp": {
+        "bytes": 34762,
+        "sha256": "00c5984c8322585acb748016da29c660522daabd87bcf4f2287d420fcd254b60"
+      },
+      "finishes/mineral.webp": {
+        "bytes": 32882,
+        "sha256": "9783c7e1f6416d0619f7b1d16765fbdd3c69d7491276bbc4b85357aac7f4ecca"
+      },
+      "finishes/oak.webp": {
+        "bytes": 28662,
+        "sha256": "26a0ecd7fc203768cb1f588b81a20aa7ebe295ae30a1c5e9b9e120f0d6d3bae1"
+      },
+      "finishes.js": {
+        "bytes": 9760,
+        "sha256": "181a04fd5a44be1d5098b50ad9a136ee0b8a8a01da5cd00e2b85a25478a7da74"
+      },
+      "ground-mobile.glb": {
+        "bytes": 130832,
+        "sha256": "37befc248da6d4eadac782e06e0f697261227241b53a165d1a2f629a9b115a54"
+      },
+      "house-mobile.glb": {
+        "bytes": 503580,
+        "sha256": "84954dd9e49506cb55be7b81bc85bc6fda58b219568cd35790f415d2c97e535b"
+      },
+      "meshopt-decoder.js": {
+        "bytes": 29019,
+        "sha256": "10b313edaa0e322b0c1b46443f6c8b186b42139fe1eca189d50c09511d0ebedc"
+      },
+      "offline.html": {
+        "bytes": 4043419,
+        "sha256": "74d4365715f1f1f08d980321fe57dd40a4429c6dfb4af0fef15a67036e11bca6"
+      },
+      "roof-mobile.glb": {
+        "bytes": 233468,
+        "sha256": "e2012f8dce2b554447d14f776382335b2e6d474c1e985b5f2585f3093b2ca32c"
+      },
+      "three-tools.js": {
+        "bytes": 644204,
+        "sha256": "55d814ec40b6657a71ce3c9db2e6c77519a542b20f01d52f933b827fa4cd7b9c"
+      },
+      "upper-mobile.glb": {
+        "bytes": 126716,
+        "sha256": "b4376cd4dec9b4c455bf14b5e014d1d6e8285dc1d17c587e9d5a1eaf85976228"
+      },
+      "viewer.html": {
+        "bytes": 4520,
+        "sha256": "f700654cead706bac3adbced390bc24e8d19b5c8fa8ddd22ca77f47a80964df6"
+      },
+      "walk-entry.webp": {
+        "bytes": 25082,
+        "sha256": "86d4c532a19ca0f38922d1151f7a8d254dc68d1249b3b217f1b7509ef76e56e4"
+      },
+      "walk.css": {
+        "bytes": 7596,
+        "sha256": "e91f63168b3db3b28aed652e8d53f7b3ff0af58d84fa78601e213044189355af"
+      },
+      "walk.html": {
+        "bytes": 4520,
+        "sha256": "f700654cead706bac3adbced390bc24e8d19b5c8fa8ddd22ca77f47a80964df6"
+      },
+      "walk.js": {
+        "bytes": 18345,
+        "sha256": "484a32019b4d68d04f044546100eee25526309ee4c04012939e492f7094bb50d"
+      }
+    }
   }
 }
