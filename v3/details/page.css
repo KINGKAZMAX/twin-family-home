@@ -117,3 +117,9 @@
 .df-spread .df-atlas figcaption{padding-top:9px}
 @media(max-width:730px){.df-spread .df-cards,.df-spread .df-atlas{grid-template-columns:1fr}.df-spread .df-notes div{grid-template-columns:6.4em minmax(0,1fr);gap:4px}.df-spread .df-sub{margin-top:32px}.df-spread .df-case .drawing{max-height:123px}}
 @media(max-width:385px){.df-spread .df-notes div{display:block}.df-spread .df-notes dt{margin-bottom:2px}}
+
+#gallery .gallery-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3.5vw,48px)}
+#gallery article{min-width:0}#gallery h3{margin:0 0 1em;font-size:1.1rem}
+#gallery figure{margin:0 0 clamp(18px,3vw,32px)}#gallery figure a{display:block;background:#e6e4db}
+#gallery figure img{display:block;width:100%;height:auto}#gallery figcaption{padding:.5em 0;color:var(--ink);font-size:.95rem}
+@media(max-width:720px){#gallery .gallery-columns{grid-template-columns:1fr}}

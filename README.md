@@ -6,7 +6,7 @@
 
 | 想看什么 | 网页入口 |
 | --- | --- |
-| 14 张 AI 效果图、模型与设计文件 | [首页效果图与下载](https://kingkazmax.github.io/twin-family-home/#files) |
+| 14 张 AI 效果图、模型与设计文件 | [14 张效果图全览](https://kingkazmax.github.io/twin-family-home/#gallery) · [模型与原始文件](https://kingkazmax.github.io/twin-family-home/#files) |
 | 13 张 A3 图纸、图纸解读和 CAD | [逐张看图](https://kingkazmax.github.io/twin-family-home/#drawings) |
 | 已建住宅与项目取舍 | [案例与方案比较](https://kingkazmax.github.io/twin-family-home/#precedents) |
 | 广东省农房工程设计图集 695 页 | [在线翻页](https://kingkazmax.github.io/twin-family-home/#atlas-inline) |
