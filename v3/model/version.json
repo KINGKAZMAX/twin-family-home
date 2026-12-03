@@ -1,0 +1,296 @@
+{
+  "version": "R3",
+  "title": "惠东返乡茶宅 · 首层共享茶餐与三电厨",
+  "date": "2026-12-03",
+  "stage": "家庭概念讨论版",
+  "units": "米",
+  "coordinates": "以下为 Blender 世界坐标。X 向右、Y 由前至后、Z 为高度；GLB / Three.js 坐标是 (X, Z, -Y)。",
+  "levels": {
+    "ground": 0,
+    "upper": 3.3,
+    "roof": 6.6,
+    "stair_enclosure_top": 9.21
+  },
+  "footprint": {
+    "ground": "8.00 × 8.00",
+    "upper_and_roof": "8.00 × 9.50",
+    "front_projection": 1.5
+  },
+  "site": "从大门望向村路，鱼塘在左、邻房在右。模型坐标 x=8 为塘、x=0 为邻，y 负向为前路。场景平面仅提示方位。",
+  "features": [
+    "首层共用 L 形电厨、两处移门、茶席与临塘餐厅。楼上两家各自独立电厨，规划三处独立排烟。",
+    "邻侧无窗，后面两间卧室各有1.75米宽后窗。",
+    "梯间继续出屋面，两段楼层各20级，屋顶出口位于前墙中心。",
+    "两边各3只浅花箱，全部位于首层轮廓投影内。前挑区保留巡视空地。",
+    "屋面对外边缘采用总高1.20米的示意安全围护，四处格栅排水口表示拟议的排水低点。",
+    "方位、土质、产权、建设边线、出屋面梯间和建筑高度、楼梯与栏杆、种植荷载、抗风锚固、防水排水均须现场和正式设计核定。"
+  ],
+  "models": {
+    "house.glb": "完整建筑，独立 Site 组表示村道、鱼塘和邻侧方向",
+    "ground.glb": "首层剖开",
+    "upper.glb": "二层剖开",
+    "roof.glb": "屋面剖开（含通往天台的梯段）",
+    "house.blend": "Blender 可编辑构件，九个分组，含独立场地方位示意"
+  },
+  "views": [
+    {
+      "file": "exterior.jpg",
+      "caption": "正面与屋顶花园",
+      "eye": [
+        15.7,
+        -18.7,
+        11.0
+      ],
+      "target": [
+        4,
+        2.9,
+        4.05
+      ]
+    },
+    {
+      "file": "living.jpg",
+      "caption": "首层共用起居室",
+      "eye": [
+        2.33,
+        4.37,
+        1.58
+      ],
+      "target": [
+        0.88,
+        6.77,
+        1.03
+      ]
+    },
+    {
+      "file": "suite.jpg",
+      "caption": "二层甲套前厅厨房",
+      "eye": [
+        3.46,
+        1.56,
+        4.87
+      ],
+      "target": [
+        1.52,
+        -0.58,
+        4.21
+      ]
+    },
+    {
+      "file": "roof.jpg",
+      "caption": "屋面花园步行视角",
+      "eye": [
+        6.83,
+        -0.83,
+        8.16
+      ],
+      "target": [
+        3.64,
+        4.4,
+        7.37
+      ]
+    },
+    {
+      "file": "bedroom.jpg",
+      "caption": "后侧卧室，从房门看后窗",
+      "eye": [
+        2.23,
+        4.46,
+        4.86
+      ],
+      "target": [
+        1.16,
+        6.85,
+        4.3
+      ]
+    },
+    {
+      "file": "dining.jpg",
+      "caption": "塘侧后翼共用餐室",
+      "eye": [
+        5.68,
+        4.33,
+        1.56
+      ],
+      "target": [
+        6.68,
+        6.19,
+        1.02
+      ]
+    },
+    {
+      "file": "bath.jpg",
+      "caption": "中部内卫与淋浴",
+      "eye": [
+        1.17,
+        2.43,
+        4.85
+      ],
+      "target": [
+        0.72,
+        3.75,
+        4.14
+      ]
+    },
+    {
+      "file": "upper-cut.jpg",
+      "caption": "二层水平剖视",
+      "eye": [
+        10.5,
+        -12,
+        30
+      ],
+      "target": [
+        4,
+        3.3,
+        3.35
+      ]
+    },
+    {
+      "file": "ground-cut.jpg",
+      "caption": "首层水平剖视",
+      "eye": [
+        11,
+        -11,
+        26
+      ],
+      "target": [
+        4,
+        4,
+        0.55
+      ]
+    },
+    {
+      "file": "roof-cut.jpg",
+      "caption": "屋面水平剖视",
+      "eye": [
+        11,
+        -11,
+        34
+      ],
+      "target": [
+        4,
+        3.25,
+        6.6
+      ]
+    },
+    {
+      "file": "rear-neighbour.webp",
+      "caption": "从邻侧后方核对山墙和后窗",
+      "eye": [
+        -12.2,
+        21.7,
+        12.3
+      ],
+      "target": [
+        4,
+        4.3,
+        4.25
+      ]
+    },
+    {
+      "file": "kitchen.jpg",
+      "caption": "共厨 L 形操作台",
+      "eye": [
+        5.2,
+        0.51,
+        1.61
+      ],
+      "target": [
+        7.04,
+        1.22,
+        1.02
+      ]
+    },
+    {
+      "file": "tea-detail.jpg",
+      "caption": "茶台细部",
+      "eye": [
+        2.14,
+        5.03,
+        1.21
+      ],
+      "target": [
+        1.37,
+        6.04,
+        0.45
+      ]
+    }
+  ],
+  "viewer": "viewer.html",
+  "walk": "walk.html",
+  "qa": "首层共厨、茶席与圆桌按 R3 协调坐标更新，线上及离线漫游共用同一份模型。",
+  "files": {
+    "house.glb": {
+      "bytes": 2246488,
+      "sha256": "8c22f661c6cf65d040c9d874e24c9e3995aa9ce2dd2fb0257692915034114572"
+    },
+    "ground.glb": {
+      "bytes": 440876,
+      "sha256": "5c4a4fa768b32a22c41f0f83d03912ea8b772986850a699b2e0cf926de4bc24b"
+    },
+    "upper.glb": {
+      "bytes": 354264,
+      "sha256": "b5ced4e81a5f322d3c00b94bbc68a09a4a48589ea9f257e2846257dfb1dfb8cb"
+    },
+    "roof.glb": {
+      "bytes": 1129440,
+      "sha256": "6a68de1a39b330f037e76cb627df8094af6c86e41285e4c1bfd944a5e0887a3d"
+    },
+    "house.blend": {
+      "bytes": 1074377,
+      "sha256": "dd4b3da1ea364e4b27621e4e2203c3451d7db22417f0e77c3c13cad2d3554a5e"
+    },
+    "exterior.jpg": {
+      "bytes": 198497,
+      "sha256": "a04f7c6dfd9581466204618ad939f5ea44bbd89940cce3f5d215c8fc8b1b5b3d"
+    },
+    "living.jpg": {
+      "bytes": 142742,
+      "sha256": "8974423f785aec70d26bb8acce7c6f6cb3c7324e1648644fac328225920bda42"
+    },
+    "suite.jpg": {
+      "bytes": 136897,
+      "sha256": "ed965490e0c9da2e8fbd19310d1afcbdd8245a709a34f43eda6e0666e4917044"
+    },
+    "roof.jpg": {
+      "bytes": 173106,
+      "sha256": "98c05605355df7f72d51dda7fccc99c06679917cace280eab0350b5fae351811"
+    },
+    "bedroom.jpg": {
+      "bytes": 119669,
+      "sha256": "08e6a4f9d947cb728573bc91867b78d1666ebda00996af57bf264bcb7b2885b8"
+    },
+    "dining.jpg": {
+      "bytes": 150627,
+      "sha256": "2d4ea4ea6187d165d5db6e70c81ec796cfa128d970dc0c04b9f8641b522d6d30"
+    },
+    "bath.jpg": {
+      "bytes": 82303,
+      "sha256": "e8530d5632bbdeecbcd4d77a092e5552e4e6bfc4c17864ae72a73c9be81242dc"
+    },
+    "upper-cut.jpg": {
+      "bytes": 145093,
+      "sha256": "1b0802780dec1e006a5257617d34e4ad8e7e797cac6f7cc53e37226424370067"
+    },
+    "ground-cut.jpg": {
+      "bytes": 143523,
+      "sha256": "db421bdc57ab62f5482fcf58b8a6b7b0f0155596ffd3e32bc4c99cbd24792eda"
+    },
+    "roof-cut.jpg": {
+      "bytes": 101358,
+      "sha256": "aad1e34290e3ebb4a497d34189f9cf3b88c367e7f9ef2c5076db3bf1921b31cd"
+    },
+    "rear-neighbour.webp": {
+      "bytes": 54774,
+      "sha256": "383f2ad25a21142a99fa1f66a2e6b1162af3bba43a7f8861168633d4cd506384"
+    },
+    "kitchen.jpg": {
+      "bytes": 139946,
+      "sha256": "69ab4d59d911a423c7ccc73667e27ed5a9da3eaa7ce346e0c371e6493d11a99b"
+    },
+    "tea-detail.jpg": {
+      "bytes": 123633,
+      "sha256": "bcaa5f6d09e3a12ed2b900ad76a4e52252390f28bd0d9c3ca8bf3ed836a60b02"
+    }
+  }
+}
