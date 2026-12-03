@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>临塘 B 版 · 三家工队比价与两户分账</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 22px 60px;max-width:1000px;font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#20392d;background:#f8f7f0;font-size:14px;line-height:1.6}h1{font-size:28px;margin:.3em 0}p{max-width:900px;margin:.5em 0}.box{padding:12px 16px;background:#e6ebdf;margin:18px 0}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:14px 0}label{display:inline-flex;align-items:center;gap:5px}input,select,button{font:inherit;background:white;color:#1d352b;border:1px solid #a9b9ac;border-radius:3px;padding:5px 7px}input{width:100%;min-width:0}input[type=number]{font-variant-numeric:tabular-nums}.controls input{width:82px}.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:680px;table-layout:fixed}th,td{padding:6px;border-bottom:1px solid #bcc5b8;vertical-align:top;text-align:left}thead{background:#dce5d7}td:first-child,th:first-child{width:26%}td:nth-child(2),th:nth-child(2){width:11%}td:nth-child(6),th:nth-child(6){width:18%}td.note input{font-size:12px}footer{font-size:12px;color:#52665a;margin-top:20px}button{background:#2f5846;color:white;border-color:#2f5846;cursor:pointer}.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}.totals article{border:1px solid #b4c1b3;padding:10px 12px}.totals strong{font-size:18px}.totals p{margin:3px 0}.muted{font-size:12px;color:#546659}input:invalid{outline:2px solid #aa4433}@media(max-width:650px){body{padding:14px 10px}.totals{grid-template-columns:1fr}}@media print{@page{size:A4 landscape;margin:9mm}body{max-width:none;background:white;font-size:9pt;padding:0}.wrap{overflow:visible}.totals{grid-template-columns:repeat(3,1fr)}input,select{border:0;background:none;padding:0}th,td{padding:3px 5px}button,.noprint{display:none}thead{display:table-header-group}tr{break-inside:avoid}h1{font-size:18pt}.box{margin:6px 0;padding:5px}.controls,.totals{margin:5px 0}footer{margin-top:5px}}
+</style>
+<body><h1>三家工队比价与两户分账</h1><p>临塘B版。首层64㎡、二层76㎡、上人天台及附属梯亭分项计价。两家独立开火。让三家按相同图纸、材料等级、工程量、税费及交付范围填含税总价。单位为人民币元。</p>
+<div class="box">B版预算按双方确认的新图号生效，原坡顶报价另存。报价中已含在其他分项、或经确认无需支出的项目，填 0 并说明原因。空白表示待问价。业主自购及风险准备金一并统计为项目资金需求。</div>
+<div class="controls"><label>图纸版本 <input id="ver" value="临塘 B 版" aria-label="图纸版本"></label><label>比价日期 <input type="date" id="date" style="width:138px"></label><label>共有部分 A 家承担 <input type="number" min="0" max="100" step="any" id="shareA" value="50"> %</label><span id="shareB"></span><button onclick="window.print()">打印或存为 PDF</button></div>
+<div class="wrap"><table><thead><tr><th>分项／范围</th><th>承担</th><th>工队一</th><th>工队二</th><th>工队三</th><th>规格、依据或排除项</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="totals" id="totals" aria-live="polite"></div>
+<footer>每家应交可追溯的细项清单；本表提供同口径汇总。风险准备金由两家协商，不构成工队应付工程款。每行承担类别可改。A、B专用升级归各自名下。页面在当前浏览器内计算，请打印留存；关页后不保留输入。</footer>
+<script>
+const items=[
+["测量、勘察、设计及必要检测","共有"],["准备工程、保险、脚手及邻屋保护","共有"],["地基、软土及塘岸保护暂估项","共有"],["主体、两层楼面及公共楼梯至二楼","共有"],["二层续梯、屋面开口及梯亭盖","共有"],["上人屋面防水、隔热、溢流及护栏","共有"],["屋面花箱支承、供水与防根保护","共有"],["前部1.5m出挑及其构造增量","共有"],["邻侧封墙、门窗纱网、立面及窗防水","共有"],["两套独立竖烟道与终端、防倒灌","共有"],["公区水电、排污、配电、计量","共有"],["首层团餐、公卫及共有装修","共有"],["A套厨房、中卫、内装及设备","A专用"],["B套厨房、中卫、内装及设备","B专用"],["院坪、岸边安全、合法接驳、排沟及清运","共有"],["试验、交付、税费及其余合同费用","共有"],["业主另购公用品及另包工程","共有"],["A家另购／专用升级","A专用"],["B家另购／专用升级","B专用"],["未分配的项目风险准备金","共有"]];
+const labels=["工队一","工队二","工队三"];
+const rows=document.getElementById("rows");
+const amounts=new Intl.NumberFormat("zh-CN",{maximumFractionDigits:2,minimumFractionDigits:2});
+items.forEach(([title,owner])=>{
+ const tr=rows.insertRow();
+ const name=tr.insertCell();name.textContent=title;
+ const sel=document.createElement("select");sel.ariaLabel=title+"承担类别";
+ for(const k of ["共有","A专用","B专用"])sel.add(new Option(k,k,false,k===owner));
+ tr.insertCell().append(sel);
+ labels.forEach(label=>{const f=document.createElement("input");f.type="number";f.min=0;f.step="0.01";f.inputMode="decimal";f.placeholder="待填";f.ariaLabel=label+" "+title;tr.insertCell().append(f);});
+ const note=document.createElement("input");note.ariaLabel=title+"规格和备注";const td=tr.insertCell();td.className="note";td.append(note);
+});
+function update(){
+ const share=document.getElementById("shareA"), pct=share.valueAsNumber;
+ const valid=Number.isFinite(pct)&&pct>=0&&pct<=100;
+ document.getElementById("shareB").textContent=valid?"B 家承担 "+(100-pct).toFixed(2).replace(/\.00$/,"")+" %":"请输入0至100之间的共有份额";
+ const results=document.getElementById("totals");results.replaceChildren();
+ labels.forEach((label,j)=>{
+  let total=0,a=0,filled=0;
+  for(const tr of rows.rows){
+   const f=tr.cells[2+j].firstElementChild;
+   if(!f.value||!f.checkValidity())continue;
+   const cents=Math.round(f.valueAsNumber*100), who=tr.cells[1].firstElementChild.value;
+   total+=cents;
+   if(who==="共有"&&valid)a+=Math.round(cents*pct/100);
+   if(who==="A专用")a+=cents;
+   filled++;
+  }
+  const done=filled===items.length;const card=document.createElement("article");
+  const summary=document.createElement("strong");summary.textContent=label+" · "+(done?"总资金":"已填小计");
+  const figure=document.createElement("p");figure.textContent=filled?"¥ "+amounts.format(total/100):"等待报价";
+  const split=document.createElement("p");split.className="muted";split.textContent=done&&valid?"A家 ¥ "+amounts.format(a/100)+"　B家 ¥ "+amounts.format((total-a)/100):"已填 "+filled+" / "+items.length+" 项。补齐报价与共有份额后显示两家分担。";
+  card.append(summary,figure,split);results.append(card);
+ });
+}
+document.body.addEventListener("input",update);document.body.addEventListener("change",update);update();
+</script></body></html>

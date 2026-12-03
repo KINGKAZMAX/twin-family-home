@@ -1,0 +1,260 @@
+{
+  "version": "V2-B",
+  "title": "同檐两户 · 临塘场地B版与共用天台",
+  "date": "2026-12-03",
+  "stage": "家庭概念讨论版",
+  "units": "米",
+  "coordinates": "以下为 Blender 世界坐标。X 向右、Y 由前至后、Z 为高度；GLB / Three.js 坐标是 (X, Z, -Y)。",
+  "levels": {
+    "ground": 0,
+    "upper": 3.3,
+    "roof": 6.6,
+    "stair_enclosure_top": 9.21
+  },
+  "footprint": {
+    "ground": "8.00 × 8.00",
+    "upper_and_roof": "8.00 × 9.50",
+    "front_projection": 1.5
+  },
+  "site": "从大门望向村路，鱼塘在左、邻房在右。模型坐标 x=8 为塘、x=0 为邻，y 负向为前路。场景平面仅提示方位。",
+  "features": [
+    "邻房侧全楼无外窗。二层镜像两户均为临前厅厨、中卫、后卧，两扇等宽后窗。首层后侧起居和用餐。",
+    "二楼双套间各自独立开火，首层共有。",
+    "梯间继续出屋面，两段楼层各20级，屋顶出口位于前墙中心。",
+    "两边各3只浅花箱，全部位于首层轮廓投影内。前挑区保留巡视空地。",
+    "屋面对外边缘采用总高1.20米的示意安全围护，四处格栅排水口表示拟议的排水低点。",
+    "方位、土质、产权、建设边线、出屋面梯间和建筑高度、楼梯与栏杆、种植荷载、抗风锚固、防水排水均须现场和正式设计核定。"
+  ],
+  "models": {
+    "house.glb": "完整建筑，独立 Site 组表示村道、鱼塘和邻侧方向",
+    "ground.glb": "首层剖开",
+    "upper.glb": "二层剖开",
+    "roof.glb": "屋面剖开（含通往天台的梯段）",
+    "house.blend": "Blender 可编辑构件，九个分组，含独立场地方位示意"
+  },
+  "views": [
+    {
+      "file": "exterior.jpg",
+      "caption": "正面与屋顶花园",
+      "eye": [
+        15.7,
+        -18.7,
+        11.0
+      ],
+      "target": [
+        4,
+        2.9,
+        4.05
+      ]
+    },
+    {
+      "file": "living.jpg",
+      "caption": "首层共用起居室",
+      "eye": [
+        2.33,
+        4.37,
+        1.58
+      ],
+      "target": [
+        0.88,
+        6.77,
+        1.03
+      ]
+    },
+    {
+      "file": "suite.jpg",
+      "caption": "二层甲套前厅厨房",
+      "eye": [
+        3.46,
+        1.56,
+        4.87
+      ],
+      "target": [
+        1.52,
+        -0.58,
+        4.21
+      ]
+    },
+    {
+      "file": "roof.jpg",
+      "caption": "屋面花园步行视角",
+      "eye": [
+        6.83,
+        -0.83,
+        8.16
+      ],
+      "target": [
+        3.64,
+        4.4,
+        7.37
+      ]
+    },
+    {
+      "file": "bedroom.jpg",
+      "caption": "后侧卧室，从房门看后窗",
+      "eye": [
+        2.23,
+        4.46,
+        4.86
+      ],
+      "target": [
+        1.16,
+        6.85,
+        4.3
+      ]
+    },
+    {
+      "file": "dining.jpg",
+      "caption": "塘侧后翼共用餐室",
+      "eye": [
+        5.68,
+        4.33,
+        1.56
+      ],
+      "target": [
+        6.68,
+        6.19,
+        1.02
+      ]
+    },
+    {
+      "file": "bath.jpg",
+      "caption": "中部内卫与淋浴",
+      "eye": [
+        1.17,
+        2.43,
+        4.85
+      ],
+      "target": [
+        0.72,
+        3.75,
+        4.14
+      ]
+    },
+    {
+      "file": "upper-cut.jpg",
+      "caption": "二层水平剖视",
+      "eye": [
+        10.5,
+        -12,
+        30
+      ],
+      "target": [
+        4,
+        3.3,
+        3.35
+      ]
+    },
+    {
+      "file": "ground-cut.jpg",
+      "caption": "首层水平剖视",
+      "eye": [
+        11,
+        -11,
+        26
+      ],
+      "target": [
+        4,
+        4,
+        0.55
+      ]
+    },
+    {
+      "file": "roof-cut.jpg",
+      "caption": "屋面水平剖视",
+      "eye": [
+        11,
+        -11,
+        34
+      ],
+      "target": [
+        4,
+        3.25,
+        6.6
+      ]
+    },
+    {
+      "file": "rear-neighbour.webp",
+      "caption": "从邻侧后方核对山墙和后窗",
+      "eye": [
+        -12.2,
+        21.7,
+        12.3
+      ],
+      "target": [
+        4,
+        4.3,
+        4.25
+      ]
+    }
+  ],
+  "viewer": "viewer.html",
+  "walk": "walk.html",
+  "qa": "模型几何已抽查36个踏面位置、144个梯段净空点、屋面门通路、边栏、种植箱及平台。抽样用于模型协调。",
+  "files": {
+    "house.glb": {
+      "bytes": 2165196,
+      "sha256": "09d41c0044c067306f88f0b430730673bdc2d32ea703277f3d65a530822a31ed"
+    },
+    "ground.glb": {
+      "bytes": 366656,
+      "sha256": "2f9c93c427ebc6a493f960ebe4172de4d89d78df79f343eb85aa28201c4192ca"
+    },
+    "upper.glb": {
+      "bytes": 354260,
+      "sha256": "86df71a3d881a44a67819f2ee30094492f7efae3ed61e06851551dc9380065d3"
+    },
+    "roof.glb": {
+      "bytes": 1129440,
+      "sha256": "ae795569a2bd0b374035996ab6caf0f76121fd0904de6089c929bb7302785ebe"
+    },
+    "house.blend": {
+      "bytes": 1064173,
+      "sha256": "a963211ed80cecaed248994661061bac4652f8db96d1a49ce2d26f9362766ca2"
+    },
+    "exterior.jpg": {
+      "bytes": 198497,
+      "sha256": "a04f7c6dfd9581466204618ad939f5ea44bbd89940cce3f5d215c8fc8b1b5b3d"
+    },
+    "living.jpg": {
+      "bytes": 141954,
+      "sha256": "ad3f6b8083c642605d75d9b0ce75b9ae3a6a4024e147a92ba990c81a58dfd0e7"
+    },
+    "suite.jpg": {
+      "bytes": 136897,
+      "sha256": "ed965490e0c9da2e8fbd19310d1afcbdd8245a709a34f43eda6e0666e4917044"
+    },
+    "roof.jpg": {
+      "bytes": 173106,
+      "sha256": "98c05605355df7f72d51dda7fccc99c06679917cace280eab0350b5fae351811"
+    },
+    "bedroom.jpg": {
+      "bytes": 119669,
+      "sha256": "08e6a4f9d947cb728573bc91867b78d1666ebda00996af57bf264bcb7b2885b8"
+    },
+    "dining.jpg": {
+      "bytes": 148122,
+      "sha256": "3a84e90bd89d0a7b48c842f5592c362181556e1f97626900da5a7c60ebfa6fcf"
+    },
+    "bath.jpg": {
+      "bytes": 82303,
+      "sha256": "e8530d5632bbdeecbcd4d77a092e5552e4e6bfc4c17864ae72a73c9be81242dc"
+    },
+    "upper-cut.jpg": {
+      "bytes": 145093,
+      "sha256": "1b0802780dec1e006a5257617d34e4ad8e7e797cac6f7cc53e37226424370067"
+    },
+    "ground-cut.jpg": {
+      "bytes": 140438,
+      "sha256": "a6ad85aeb4f174bc2255f64c2f34048c0e936c01b14b09696aff13f39fcf1bda"
+    },
+    "roof-cut.jpg": {
+      "bytes": 101358,
+      "sha256": "aad1e34290e3ebb4a497d34189f9cf3b88c367e7f9ef2c5076db3bf1921b31cd"
+    },
+    "rear-neighbour.webp": {
+      "bytes": 54774,
+      "sha256": "383f2ad25a21142a99fa1f66a2e6b1162af3bba43a7f8861168633d4cd506384"
+    }
+  }
+}
