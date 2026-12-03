@@ -1,13 +1,19 @@
 # 同檐两户 · 惠东返乡茶宅
 
-[微信图文首页](https://kingkazmax.github.io/twin-family-home/) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v3/model/walk.html) · [13 张 A3 图与 CAD](https://kingkazmax.github.io/twin-family-home/v3/drawings/index.html)
+[打开微信图文首页](https://kingkazmax.github.io/twin-family-home/) · [完整资料目录与检索](https://kingkazmax.github.io/twin-family-home/#all-details) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v3/model/walk.html)
 
-首层 64 ㎡两家共用，增加公用电厨、长凳茶席和临塘圆桌。二层 76 ㎡分两套，各有厨房、独卫及一间后窗卧室。屋顶菜园从共用楼梯直达。站门口面朝村道，左手是鱼塘，右邻侧无窗。
+首层 64 ㎡供两家饮茶、聚餐、共用电厨。二层 76 ㎡分为两套，各有独立厨房、卫生间和一间后窗卧室。共用楼梯直达可种花种菜的屋顶。站在自家门口面朝村道，左手临塘，右手邻房一侧留整面实墙。
 
-- [五个已建案例与广东农房图册排版示例](https://kingkazmax.github.io/twin-family-home/v3/drawings/cases.html)
-- [预算、三家询价工作表与本地承包装修联络渠道](https://kingkazmax.github.io/twin-family-home/v3/cost/index.html)
-- [父亲户地上合建的约定、亲属出资和下一代安排](https://kingkazmax.github.io/twin-family-home/v3/family/index.html)
-- [当前家庭离线资料](https://kingkazmax.github.io/twin-family-home/v3/files/family-v3.zip)
-- [附全套广东农房图集的 R3 完整资料](https://github.com/KINGKAZMAX/twin-family-home/releases/download/tea-home-r3/complete-r3.zip)
+| 想看什么 | 网页入口 |
+| --- | --- |
+| 14 张 AI 效果图、模型与设计文件 | [首页效果图与下载](https://kingkazmax.github.io/twin-family-home/#files) |
+| 13 张 A3 图纸、图纸解读和 CAD | [逐张看图](https://kingkazmax.github.io/twin-family-home/#drawings) |
+| 已建住宅与项目取舍 | [案例与方案比较](https://kingkazmax.github.io/twin-family-home/#precedents) |
+| 广东省农房工程设计图集 695 页 | [在线翻页](https://kingkazmax.github.io/twin-family-home/#atlas-inline) |
+| 24 项预算、6 个本地询价渠道、三家工队对价 | [估算明细](https://kingkazmax.github.io/twin-family-home/#cost-full) · [找工队](https://kingkazmax.github.io/twin-family-home/#cost-contacts) · [在线填报价](https://kingkazmax.github.io/twin-family-home/#compare-online) |
+| 两家出资、使用与下一代安排 | [家庭协议](https://kingkazmax.github.io/twin-family-home/#family-agreement) |
+| 报建、承包和验收 | [报建手册](https://kingkazmax.github.io/twin-family-home/#permit-guide) · [合同主文](https://kingkazmax.github.io/twin-family-home/#construction-contract) · [合同补充](https://kingkazmax.github.io/twin-family-home/#construction-addendum) |
 
-本次发布包括 7 张新增 AI 生活场景、同源模型视图、Blender/GLB、纸空间 DXF、预算 XLSX、家庭协议及工程增补。方案用于家庭讨论、现场委托和询价。图件内注明实测、塘岸勘察、结构机电及审批的待办事项。照片制作说明与模型软件许可证随文件提供。R1、R2 的资料保留以供对照。
+[家庭离线版（含省图集选页）](https://kingkazmax.github.io/twin-family-home/v3/files/web-details.zip) · [完整离线版（含省图集原版 PDF 和全部 695 页）](https://github.com/KINGKAZMAX/twin-family-home/releases/download/tea-home-details/complete.zip)
+
+项目图用于家庭讨论、设计委托和询价。施工前须结合实测边界、塘岸地勘、结构机电设计和当地审批确定正式图。模型、纸空间 DXF、报价 XLSX、填写版协议与 PDF 随网页提供。
