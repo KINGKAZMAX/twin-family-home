@@ -1,5 +1,13 @@
 # 同檐两户 · 惠东返乡茶宅
 
+## 爸爸的手绘方案与三层版
+
+一楼两家共用，二、三楼各有两卧、独立厨卫，天台走公共楼梯。网页同时保留爸爸前 A 后 B 的两层方案、原稿与转绘，以及套用同一价格口径的 27 项造价比较。
+
+[看手绘、平面和室内图](https://kingkazmax.github.io/twin-family-home/father/) · [从茶厅直接进入三层漫游](https://kingkazmax.github.io/twin-family-home/father/model/index.html?scheme=three&mode=eye&place=tea) · [七页 A3 方案图册](https://kingkazmax.github.io/twin-family-home/father/plans/owner-set.pdf) · [本版离线包](https://kingkazmax.github.io/twin-family-home/father/father-options.zip)
+
+## 原版两层临塘茶宅
+
 [打开微信图文首页](https://kingkazmax.github.io/twin-family-home/) · [完整资料目录与检索](https://kingkazmax.github.io/twin-family-home/#all-details) · [第一人称漫游](https://kingkazmax.github.io/twin-family-home/v3/model/walk.html)
 
 手机首页可逐层查看平面，从村道一键进入 Three.js 漫游。左侧摇杆移动，右侧拖动或四向按钮改变视线。材质页以同一视点展示三套饰面，可走入对应的实时模型。
